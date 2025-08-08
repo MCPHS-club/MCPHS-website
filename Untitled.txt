@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCPHS at Purdue</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <nav class="bg-blue-900 text-white p-4">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">MCPHS Purdue</h1>
+      <ul class="flex gap-6">
+        <li><a href="#home" class="hover:text-yellow-400">Home</a></li>
+        <li><a href="#about" class="hover:text-yellow-400">About</a></li>
+        <li><a href="#officers" class="hover:text-yellow-400">Officers</a></li>
+        <li><a href="#events" class="hover:text-yellow-400">Events</a></li>
+        <li><a href="#membership" class="hover:text-yellow-400">Membership</a></li>
+        <li><a href="#contact" class="hover:text-yellow-400">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-4">Minority Coalition for Pre-Health Students</h2>
+      <p class="text-lg text-gray-700 max-w-3xl mx-auto">Fostering a supportive, inclusive, and empowering community for underrepresented minority students pursuing careers in healthcare at Purdue University.</p>
+    </div>
+  </section>
+
+  <section id="about" class="py-16 bg-gray-100">
+    <div class="max-w-5xl mx-auto px-4">
+      <h3 class="text-3xl font-semibold mb-6">About Us</h3>
+      <p class="mb-4">Our mission is to advance equity, representation, and opportunity through academic support, professional development, mentorship, service, and advocacy. We aim to inspire one another to achieve excellence, strengthen our presence in health professions, and contribute meaningfully to the communities we serve.</p>
+      <ul class="list-disc list-inside text-gray-700">
+        <li>Fostering an inclusive and empowering community</li>
+        <li>Providing resources for academic and professional growth</li>
+        <li>Promoting access to shadowing, volunteering, and mentoring</li>
+        <li>Hosting workshops, guest speakers, and wellness programs</li>
+        <li>Facilitating open discussions about challenges faced by minority pre-health students</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="officers" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4">
+      <h3 class="text-3xl font-semibold mb-6">Our Officers</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-4 border rounded-lg shadow-sm">
+          <h4 class="font-bold">President</h4>
+          <p>Diego Eke - eked@purdue.edu</p>
+        </div>
+        <div class="p-4 border rounded-lg shadow-sm">
+          <h4 class="font-bold">Treasurer</h4>
+          <p>Stanley Dong - dong354@purdue.edu</p>
+        </div>
+        <div class="p-4 border rounded-lg shadow-sm">
+          <h4 class="font-bold">Secretary</h4>
+          <p>Serenity Diaz - diaz198@purdue.edu</p>
+        </div>
+        <div class="p-4 border rounded-lg shadow-sm">
+          <h4 class="font-bold">Advisors</h4>
+          <p>Dr. Mark Wilson & Giselle Salina-Bender</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" class="py-16 bg-gray-100">
+    <div class="max-w-5xl mx-auto px-4">
+      <h3 class="text-3xl font-semibold mb-6">Events & Opportunities</h3>
+      <p>We host monthly meetings, professional workshops, service activities, and guest speaker sessions to enhance our members' academic and professional journeys.</p>
+    </div>
+  </section>
+
+  <section id="membership" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4">
+      <h3 class="text-3xl font-semibold mb-6">Membership</h3>
+      <p>Open to all Purdue students interested in healthcare careers, with a focus on supporting underrepresented groups. Active members must attend at least two meetings per semester and participate in one event or service activity.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="py-16 bg-gray-100">
+    <div class="max-w-5xl mx-auto px-4">
+      <h3 class="text-3xl font-semibold mb-6">Contact Us</h3>
+      <p>Email: <a href="mailto:eked@purdue.edu" class="text-blue-700">eked@purdue.edu</a></p>
+    </div>
+  </section>
+
+  <footer class="bg-blue-900 text-white text-center py-4">
+    <p>&copy; 2025 Minority Coalition for Pre-Health Students at Purdue University</p>
+  </footer>
+</body>
+</html>
